@@ -1,20 +1,20 @@
 {
-  "name": "pixelmatch",
-  "package": "pixelmatch",
-  "version": "1.0.0",
-  "title": "مكتبة pixelmatch — مكتبة pixelmatch للغة APL للغة APL",
-  "description": "مكتبة pixelmatch للغة APL. كلمات عربية للغة APL تلف حزمة pixelmatch.",
-  "entry": "pixelmatch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pixelmatch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pixelmatch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pixelmatch"
+ "name": "pixelmatch",
+ "package": "pixelmatch",
+ "version": "1.0.0",
+ "title": "مكتبة pixelmatch للغة APL",
+ "description": "مكتبة pixelmatch للغة APL. كلمات عربية للغة APL تلف حزمة pixelmatch.",
+ "entry": "pixelmatch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pixelmatch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pixelmatch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pixelmatch"
 }
