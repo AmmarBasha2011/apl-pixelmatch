@@ -3,7 +3,7 @@
  "package": "pixelmatch",
  "version": "1.0.0",
  "title": "مكتبة pixelmatch للغة APL",
- "description": "مكتبة pixelmatch للغة APL. كلمات عربية للغة APL تلف حزمة pixelmatch.",
+ "description": "مقارنة الصور على مستوى البكسل بأسماء عربية: الفروق وتمويه الحواف.",
  "entry": "pixelmatch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
